@@ -14,6 +14,8 @@
 - 🔋 **[ai-headroom](https://github.com/Tranman324/ai-headroom)**: a Mac menu-bar app that warns you before Claude or Codex cuts you off. 266 tests, because I don't trust myself.
 - 🎙️ **[sitescribe](https://github.com/Tranman324/sitescribe)**: talk into your phone, get clean notes back without the subscription.
 - 📚 **[agent-skills](https://github.com/Tranman324/agent-skills)**: the playbooks my agents actually use.
+- 🧭 **[project-cockpit](https://github.com/Tranman324/project-cockpit)**: long AI sessions forget everything. this keeps one tiny status file current so the next session picks up right where the last one left off.
+- ✉️ **[email-craft](https://github.com/Tranman324/email-craft)**: an agent skill that designs emails like a brand would, builds them like an engineer would, then checks its own work.
 
 **🤓 the resume part, real quick**
 
